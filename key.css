@@ -1,0 +1,128 @@
+/* Color Palette: */
+/* --color-dark: #1a1a1a; (Nearly black) */
+/* --color-amber-main: #efba0df9; (Vagabond's primary yellow/amber) */
+/* --color-amber-light: #ffeb3b; */
+/* --color-white: #ffffff; */
+/* --font-primary: 'Poppins', sans-serif; */
+/* --font-mono: 'Roboto Mono', monospace; */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-image: url("./bg-s.jpg");
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+  color: var(--color-white);
+  font-family: "Poppins", sans-serif;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  /* Smooth background for a sleeker feel */
+  transition: background-color 0.5s ease;
+}
+
+/* Main Centered Container */
+#main-container {
+  padding: 40px;
+  border-radius: 15px;
+  background-color: rgba(255, 255, 255, 0.05); /* Glass-like effect */
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  max-width: 90%;
+  width: 600px;
+  height: auto;
+  text-align: center;
+  /* Add transition for smooth effect */
+  transition: transform 0.7s ease, background-color 0.3s ease, scale 0.3s ease;
+}
+
+/* Hover Effect */
+#main-container:hover {
+  /* Translate 5 pixels down (Y-axis) */
+  transform: translateY(-10px);
+  scale: 1.12;
+  /* Change background color to a slight yellow (e.g., a light, transparent gold) */
+  background-color: rgba(47, 45, 34, 0.726); /* Slightly transparent light yellow */
+}
+/* Header and Title Styling */
+.title {
+  font-size: 2.5em;
+  font-weight: 700;
+  color: #efba0df9;
+  margin-bottom: 5px;
+  text-shadow: 0 0 5px rgba(239, 186, 13, 0.5);
+}
+
+.subtitle {
+  font-size: 1em;
+  color: #ffd670;
+  margin-bottom: 30px;
+}
+
+/* Initial Message Styling */
+.initial-message {
+  padding: 20px;
+  font-size: 1.2em;
+  color: #aaa;
+}
+
+/* Dynamic Content and Table Styling */
+.key-details-wrapper {
+  /* Ensures the container respects the table size */
+  min-height: 100px;
+}
+
+/* Styles for the wrapper div injected by JavaScript */
+.color {
+  display: flex;
+  justify-content: center;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  overflow: hidden;
+  border-radius: 10px;
+  border: 1px solid #efba0df9;
+  box-shadow: 0 5px 15px rgba(239, 186, 13, 0.2);
+  font-family: "Roboto Mono", monospace;
+}
+
+th,
+td {
+  padding: 15px;
+  border: 1px solid rgba(239, 186, 13, 0.3);
+  text-align: center;
+  font-size: 1em;
+}
+
+th {
+  background-color: #efba0df9;
+  color: #1a1a1a;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+tr:nth-child(even) {
+  background-color: rgba(239, 186, 13, 0.05);
+}
+
+td {
+  color: #ffffff;
+  font-size: 1.2em;
+}
+
+/* Highlight the key output */
+tr:last-child td:first-child {
+  font-size: 1.5em;
+  font-weight: bold;
+  color: #ffeb3b; /* Brighter amber for the main output */
+}
